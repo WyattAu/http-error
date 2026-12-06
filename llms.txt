@@ -1,0 +1,14 @@
+# http-error
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [http-errors](https://docs.rs/http-errors): v?, 
+
+## Docs
+
+- [http-error site](https://http-error.wyattau.com/)
+- [Source](https://github.com/WyattAu/http-error)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
