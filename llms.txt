@@ -1,10 +1,10 @@
 # http-error
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Derive macro for mapping error enums to HTTP status codes. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [http-errors](https://docs.rs/http-errors): v?, 
+- [http-errors](https://docs.rs/http-errors): v0.1.1, Derive macro for mapping error enums to HTTP status codes
 
 ## Docs
 
