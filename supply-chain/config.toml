@@ -4,6 +4,9 @@
 [cargo-vet]
 version = "0.10"
 
+[imports.mozilla]
+url = "https://raw.githubusercontent.com/mozilla/supply-chain/main/audits.toml"
+
 [policy.error-codes]
 audit-as-crates-io = true
 
@@ -12,14 +15,6 @@ audit-as-crates-io = true
 
 [[exemptions.autocfg]]
 version = "1.5.1"
-criteria = "safe-to-run"
-
-[[exemptions.bit-set]]
-version = "0.8.0"
-criteria = "safe-to-run"
-
-[[exemptions.bit-vec]]
-version = "0.8.0"
 criteria = "safe-to-run"
 
 [[exemptions.bitflags]]
@@ -34,16 +29,8 @@ criteria = "safe-to-run"
 version = "0.3.14"
 criteria = "safe-to-run"
 
-[[exemptions.error-codes]]
-version = "1.1.0"
-criteria = "safe-to-deploy"
-
 [[exemptions.fastrand]]
 version = "2.5.0"
-criteria = "safe-to-run"
-
-[[exemptions.fnv]]
-version = "1.0.7"
 criteria = "safe-to-run"
 
 [[exemptions.getrandom]]
@@ -53,10 +40,6 @@ criteria = "safe-to-run"
 [[exemptions.getrandom]]
 version = "0.4.3"
 criteria = "safe-to-run"
-
-[[exemptions.http-errors]]
-version = "0.1.0"
-criteria = "safe-to-deploy"
 
 [[exemptions.itoa]]
 version = "1.0.18"
@@ -137,22 +120,6 @@ criteria = "safe-to-run"
 [[exemptions.rusty-fork]]
 version = "0.3.1"
 criteria = "safe-to-run"
-
-[[exemptions.serde]]
-version = "1.0.229"
-criteria = "safe-to-deploy"
-
-[[exemptions.serde_core]]
-version = "1.0.229"
-criteria = "safe-to-deploy"
-
-[[exemptions.serde_derive]]
-version = "1.0.229"
-criteria = "safe-to-deploy"
-
-[[exemptions.serde_json]]
-version = "1.0.151"
-criteria = "safe-to-deploy"
 
 [[exemptions.syn]]
 version = "2.0.119"
